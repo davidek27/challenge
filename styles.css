@@ -1,0 +1,170 @@
+:root {
+    --blueviolet: blueviolet;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+
+.primary-button{
+    background-color: blueviolet;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 5px 7px;
+
+}
+.hero-image-area{
+    border-radius: 12px;
+    object-fit: cover;
+    margin-bottom: 16px;
+}
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.logo{
+    width: 500px;
+    height: 50px;
+}
+
+
+.main-nav{
+    text-align: right;
+    gap: 30px;
+    margin-bottom: 16px;
+}
+
+.main-nav a{
+}
+
+.nav-link{
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-align: right;
+
+}
+
+
+.header-container{
+
+}
+
+.hero-content{
+    margin-bottom: 50px;
+    text-align: right;
+    flex: 1;
+}
+
+.nav-logo{
+    text-align: left;
+}
+
+.nav-components{
+    text-align: right;
+    gap: 30px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.hero-image-area{
+    position: relative;
+}
+
+.hero-shape{
+
+}
+
+.header-button{
+    background-color: blueviolet;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    display: flex;
+}
+
+
+
+.section-title{
+    text-align: center;
+    margin-bottom: 50px;
+    font-size:35px;
+}
+
+
+.reasons-section{
+    text-align: center;
+    padding: 80px 0;
+
+}
+
+
+.reasons-grid{
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+}
+
+.reason-card{
+    flex: 1;
+    text-align: left;
+}
+
+.reason-title{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.reason-link{
+   font-weight: bold;
+    text-transform: uppercase;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
